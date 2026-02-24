@@ -13,3 +13,4 @@ C:\Users\NailAdmin\RiderProjects\Invoicer\BusinessLogic\obj\Debug\net9.0\Busines
 C:\Users\NailAdmin\RiderProjects\Invoicer\BusinessLogic\obj\Debug\net9.0\refint\BusinessLogic.dll
 C:\Users\NailAdmin\RiderProjects\Invoicer\BusinessLogic\obj\Debug\net9.0\BusinessLogic.pdb
 C:\Users\NailAdmin\RiderProjects\Invoicer\BusinessLogic\obj\Debug\net9.0\ref\BusinessLogic.dll
+C:\Users\NailAdmin\RiderProjects\Invoicer\BusinessLogic\obj\Debug\net9.0\BusinessLogic.sourcelink.json

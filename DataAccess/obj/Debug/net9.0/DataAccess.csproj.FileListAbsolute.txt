@@ -12,3 +12,4 @@ C:\Users\NailAdmin\RiderProjects\Invoicer\DataAccess\obj\Debug\net9.0\refint\Dat
 C:\Users\NailAdmin\RiderProjects\Invoicer\DataAccess\obj\Debug\net9.0\DataAccess.pdb
 C:\Users\NailAdmin\RiderProjects\Invoicer\DataAccess\obj\Debug\net9.0\DataAccess.genruntimeconfig.cache
 C:\Users\NailAdmin\RiderProjects\Invoicer\DataAccess\obj\Debug\net9.0\ref\DataAccess.dll
+C:\Users\NailAdmin\RiderProjects\Invoicer\DataAccess\obj\Debug\net9.0\DataAccess.sourcelink.json

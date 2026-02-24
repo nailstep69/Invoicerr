@@ -52,7 +52,7 @@ public class InvoicesController : ControllerBase
         return NoContent();
     }
 
-    [HttpPatch("archive/{id}")]
+    [HttpPatch("{id}/archive")]
     public async Task<IActionResult> Archive(int id)
     {
         await _invoiceService.ArchiveAsync(id);

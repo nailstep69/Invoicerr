@@ -1,7 +1,7 @@
 using BusinessLogic.Interfaces;
 using DataAccess.Entities;
 using Microsoft.AspNetCore.Mvc;
-
+using DataAccess.Models;
 namespace WebApi.Controllers;
 
 [ApiController]
@@ -13,6 +13,13 @@ public class CustomersController : ControllerBase
     public CustomersController(ICustomerService customerService)
     {
         _customerService = customerService;
+    }
+    [HttpGet]
+    public async Task<IActionResult> GetPagedAsync(
+        [FromQuery] CustomerQueryParameters query)
+    {
+        var result = await _customerService.GetPagedAsync(query);
+        return Ok(result);
     }
 
     [HttpGet]

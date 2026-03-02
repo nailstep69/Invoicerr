@@ -1,5 +1,5 @@
 using DataAccess.Entities;
-
+using DataAccess.Models;
 namespace BusinessLogic.Interfaces;
 
 public interface ICustomerService
@@ -10,4 +10,6 @@ public interface ICustomerService
     Task UpdateAsync(Customer customer);
     Task DeleteAsync(int id);
     Task ArchiveAsync(int id);
+    
+    Task<PagedResult<Customer>> GetPagedAsync(CustomerQueryParameters query);
 }

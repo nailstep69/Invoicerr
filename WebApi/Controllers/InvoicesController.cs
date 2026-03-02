@@ -48,6 +48,7 @@ public class InvoicesController : ControllerBase
     [HttpDelete("{id}")]
     public async Task<IActionResult> Delete(int id)
     {
+        
         await _invoiceService.DeleteAsync(id);
         return NoContent();
     }

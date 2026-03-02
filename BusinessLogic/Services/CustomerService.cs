@@ -1,6 +1,7 @@
 using DataAccess.Entities;
 using DataAccess.Repositories.Interfaces;
 using BusinessLogic.Interfaces;
+using DataAccess.Models;
 
 namespace BusinessLogic.Services;
 
@@ -13,6 +14,14 @@ public class CustomerService : ICustomerService
         _customerRepository = customerRepository;
     }
 
+    /// ////////////////////
+    
+    public async Task<PagedResult<Customer>> 
+        GetPagedAsync(CustomerQueryParameters query)
+    {
+        return await _customerRepository.GetPagedAsync(query);
+    }
+    /// ////////////////////
     public async Task<Customer?> GetByIdAsync(int id)
     {
         return await _customerRepository.GetByIdAsync(id);

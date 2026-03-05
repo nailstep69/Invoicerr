@@ -22,7 +22,7 @@ public class CustomersController : ControllerBase
         return Ok(result);
     }
 
-    [HttpGet]
+    [HttpGet("all")]
     public async Task<IActionResult> GetAll()
     {
         var customers = await _customerService.GetAllAsync();

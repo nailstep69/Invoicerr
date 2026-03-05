@@ -159,3 +159,6 @@ C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\obj\Debug\net9.0\WebApi.pdb
 C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\obj\Debug\net9.0\WebApi.genruntimeconfig.cache
 C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\obj\Debug\net9.0\ref\WebApi.dll
 C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\obj\Debug\net9.0\WebApi.sourcelink.json
+C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\bin\Debug\net9.0\FluentValidation.dll
+C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\bin\Debug\net9.0\FluentValidation.AspNetCore.dll
+C:\Users\NailAdmin\RiderProjects\Invoicer\WebApi\bin\Debug\net9.0\FluentValidation.DependencyInjectionExtensions.dll

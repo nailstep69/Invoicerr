@@ -1,7 +1,7 @@
 using BusinessLogic.Interfaces;
 using DataAccess.Entities;
 using Microsoft.AspNetCore.Mvc;
-using DataAccess.Models;
+using DataAccess.Entities;
 namespace WebApi.Controllers;
 
 [ApiController]

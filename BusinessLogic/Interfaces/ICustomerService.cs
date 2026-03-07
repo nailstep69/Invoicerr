@@ -1,5 +1,5 @@
 using DataAccess.Entities;
-using DataAccess.Models;
+using DataAccess.Entities;
 namespace BusinessLogic.Interfaces;
 
 public interface ICustomerService

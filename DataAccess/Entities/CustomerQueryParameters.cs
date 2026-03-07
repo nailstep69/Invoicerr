@@ -1,4 +1,4 @@
-namespace DataAccess.Models;
+namespace DataAccess.Entities;
 
 public class CustomerQueryParameters
 {

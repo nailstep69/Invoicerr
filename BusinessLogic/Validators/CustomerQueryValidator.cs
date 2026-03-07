@@ -1,5 +1,5 @@
 using FluentValidation;
-using DataAccess.Models;
+using DataAccess.Entities;
 
 namespace BusinessLogic.Validators;
 

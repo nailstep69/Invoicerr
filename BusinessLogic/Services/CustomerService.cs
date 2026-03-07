@@ -1,7 +1,7 @@
 using DataAccess.Entities;
 using DataAccess.Repositories.Interfaces;
 using BusinessLogic.Interfaces;
-using DataAccess.Models;
+using DataAccess.Entities;
 
 namespace BusinessLogic.Services;
 

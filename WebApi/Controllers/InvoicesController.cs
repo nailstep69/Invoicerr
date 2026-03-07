@@ -1,6 +1,7 @@
+using Microsoft.AspNetCore.Mvc;
 using BusinessLogic.Interfaces;
 using DataAccess.Entities;
-using Microsoft.AspNetCore.Mvc;
+using BusinessLogic.Models;
 
 namespace WebApi.Controllers;
 
@@ -16,6 +17,13 @@ public class InvoicesController : ControllerBase
     }
 
     [HttpGet]
+    public async Task<IActionResult> GetPaged([FromQuery] InvoiceQueryParameters query)
+    {
+        var result = await _invoiceService.GetPagedAsync(query);
+        return Ok(result);
+    }
+
+    [HttpGet("all")]
     public async Task<IActionResult> GetAll()
     {
         var invoices = await _invoiceService.GetAllAsync();
@@ -48,12 +56,11 @@ public class InvoicesController : ControllerBase
     [HttpDelete("{id}")]
     public async Task<IActionResult> Delete(int id)
     {
-        
         await _invoiceService.DeleteAsync(id);
         return NoContent();
     }
 
-    [HttpPatch("{id}/archive")]
+    [HttpPatch("archive/{id}")]
     public async Task<IActionResult> Archive(int id)
     {
         await _invoiceService.ArchiveAsync(id);

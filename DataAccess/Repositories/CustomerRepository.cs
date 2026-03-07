@@ -1,7 +1,7 @@
 using DataAccess.Entities;
 using Microsoft.EntityFrameworkCore;
 using DataAccess.Repositories.Interfaces;
-using DataAccess.Models;
+
 namespace DataAccess.Repositories;
 
 public class CustomerRepository : ICustomerRepository
@@ -31,9 +31,7 @@ public class CustomerRepository : ICustomerRepository
 
         customers = query.SortBy.ToLower() switch
         {
-            "name" => query.Descending
-                ? customers.OrderByDescending(c => c.Name)
-                : customers.OrderBy(c => c.Name),
+            "name" => query.Descending ? customers.OrderByDescending(c => c.Name) : customers.OrderBy(c => c.Name),
 
             _ => customers.OrderBy(c => c.Id)
         };
